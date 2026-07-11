@@ -1,0 +1,133 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+    width: 100%;
+    height: 100vh;
+    background: rgb(202, 250, 218);
+    display: grid;
+    place-items: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: auto;
+    gap: 0;
+}
+
+
+
+.card {
+    width: 400px;
+    background: #fff;
+    border-radius: 9px;
+}
+
+.title {
+    width: 100%;
+    height: 40px;
+    position: relative;
+    border-bottom: 1px solid #e5f7eb;
+    padding-left: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+}
+
+.card .sections {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+hr {
+    background: #e5f7eb;
+    border: none;
+    height: 1px;
+}
+
+.card .sections .section {
+    display: grid;
+    gap: 10px;
+}
+
+.card .sections .section span {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    display: block;
+    text-transform: uppercase;
+}
+
+.card .sections .section p {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.promo-code form {
+    display: grid;
+    grid-template-columns: 1fr 80px;
+    gap: 10px;
+    padding: 0;
+}
+
+.promo-code form input {
+    width: auto;
+    height: 36px;
+    background: #e5f7eb;
+    padding-left: 12px;
+    border: 0;
+    outline: none;
+    border: 1px solid #9ec7ac;
+    border-radius: 5px;
+}
+
+.promo-code form button {
+
+    background: #7faf8f;
+    font-size: 13px;
+    font-weight: 600;
+    border: 0;
+    outline: none;
+
+    border-radius: 5px;
+
+}
+
+.payment .details {
+    display: grid;
+    grid-template-columns: 10fr 1fr;
+    gap: 2px;
+}
+
+.checkout .footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 10px 10px 20px;
+}
+
+.checkout .footer .price {
+    font-size: 20px;
+}
+
+.checkout-btn {
+    width: 160px;
+    height: 36px;
+    border-radius: 8px;
+    border: none;
+    border: 1px solid #82b391;
+    background: #8eb89c;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
